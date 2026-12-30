@@ -1,5 +1,4 @@
 fn main() {
-    #[derive(Debug)]
     enum OptionalOfIThirtyTwo {
         OfAnIThirtyTwo(i32),
         IsNothing,
