@@ -1,8 +1,8 @@
 fn main() {
     let mut variable = 6; // you can do without setting the type
     println!("{}", variable);
-    variable = 5;
-    println!("{}", variable); // still can change variable
+    variable = 5; // still can change variable
+    println!("{}", variable);
     let reference_variable: &u8 = &variable;
     println!("{}", variable); // can print
     // variable = 7; // can not change variable because variable still being borrowed
