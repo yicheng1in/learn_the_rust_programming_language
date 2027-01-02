@@ -15,7 +15,7 @@ fn main() {
     println!("{}", implicit_e);
     let sum_of_a_b = a + b + 9;
     println!("{}", sum_of_a_b);
-    // mutabillity varible
+    // mutabillity variable
     let mut mutant = 10;
     println!("{}", mutant);
     mutant = 12;
