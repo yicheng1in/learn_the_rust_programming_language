@@ -1,14 +1,14 @@
 fn main() {
-    let mut varible = 6; // you can do without setting the type
-    println!("{}", varible);
-    varible = 5;
-    println!("{}", varible); // still can change varible
-    let reference_varible: &u8 = &varible;
-    println!("{}", varible);
-    // varible = 7; // can not change varible because varible still being borrowed
-    println!("{}", *reference_varible);
-    // *reference_varible = 8; // will not compile, because is immutable
-    varible = 10; // duo to reference_varible was used, borrowed end, varible can change now
-    println!("{}", varible);
-    // println!("{}", *reference_varible); // borrowed ended, so can not use
+    let mut variable = 6; // you can do without setting the type
+    println!("{}", variable);
+    variable = 5;
+    println!("{}", variable); // still can change variable
+    let reference_variable: &u8 = &variable;
+    println!("{}", variable);
+    // variable = 7; // can not change variable because variable still being borrowed
+    println!("{}", *reference_variable);
+    // *reference_variable = 8; // will not compile, because is immutable
+    variable = 10; // duo to reference_variable was used, borrowed end, variable can change now
+    println!("{}", variable);
+    // println!("{}", *reference_variable); // borrowed ended, so can not use
 }
