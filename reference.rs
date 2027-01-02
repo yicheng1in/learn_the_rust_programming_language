@@ -4,7 +4,7 @@ fn main() {
     variable = 5;
     println!("{}", variable); // still can change variable
     let reference_variable: &u8 = &variable;
-    println!("{}", variable);
+    println!("{}", variable); // can print
     // variable = 7; // can not change variable because variable still being borrowed
     println!("{}", *reference_variable);
     // *reference_variable = 8; // will not compile, because is immutable
